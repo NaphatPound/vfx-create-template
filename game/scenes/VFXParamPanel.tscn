@@ -1,0 +1,64 @@
+[gd_scene load_steps=2 format=3 uid="uid://btemplate_panel"]
+
+[ext_resource type="Script" path="res://scripts/vfx_param_panel.gd" id="1_panel"]
+
+[node name="VFXParamPanel" type="CanvasLayer"]
+script = ExtResource("1_panel")
+
+[node name="Margin" type="MarginContainer" parent="."]
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -480.0
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="Background" type="ColorRect" parent="Margin"]
+color = Color(0.06, 0.07, 0.1, 0.85)
+mouse_filter = 1
+
+[node name="Root" type="VBoxContainer" parent="Margin"]
+
+[node name="Title" type="Label" parent="Margin/Root"]
+text = "VFX PARAM PANEL"
+
+[node name="SlotRow" type="HBoxContainer" parent="Margin/Root"]
+
+[node name="NameLabel" type="Label" parent="Margin/Root"]
+text = "EDITING: fire"
+
+[node name="ParamGrid" type="GridContainer" parent="Margin/Root"]
+columns = 2
+
+[node name="ButtonRow" type="HBoxContainer" parent="Margin/Root"]
+
+[node name="SaveBtn" type="Button" parent="Margin/Root/ButtonRow"]
+text = "Save"
+
+[node name="LoadBtn" type="Button" parent="Margin/Root/ButtonRow"]
+text = "Load"
+
+[node name="ResetBtn" type="Button" parent="Margin/Root/ButtonRow"]
+text = "Reset"
+
+[node name="TestBtn" type="Button" parent="Margin/Root/ButtonRow"]
+text = "Cast test"
+
+[node name="ButtonRow2" type="HBoxContainer" parent="Margin/Root"]
+
+[node name="ExportBtn" type="Button" parent="Margin/Root/ButtonRow2"]
+text = "Export this"
+
+[node name="ExportAllBtn" type="Button" parent="Margin/Root/ButtonRow2"]
+text = "Export ALL"
+
+[node name="StatusLabel" type="RichTextLabel" parent="Margin/Root"]
+custom_minimum_size = Vector2(0, 100)
+bbcode_enabled = true
+text = ""
+visible = false
+fit_content = true
+selection_enabled = true
+focus_mode = 2

@@ -1,0 +1,122 @@
+[gd_scene load_steps=15 format=3 uid="uid://btemplate_main"]
+
+[ext_resource type="PackedScene" uid="uid://btemplate_player" path="res://scenes/Player.tscn" id="1_player"]
+[ext_resource type="PackedScene" uid="uid://btemplate_zombie" path="res://scenes/Zombie.tscn" id="2_zombie"]
+[ext_resource type="PackedScene" uid="uid://btemplate_hud" path="res://scenes/HUD.tscn" id="3_hud"]
+[ext_resource type="PackedScene" uid="uid://btemplate_panel" path="res://scenes/VFXParamPanel.tscn" id="4_panel"]
+[ext_resource type="Script" path="res://scripts/zombie_spawner.gd" id="5_spawner"]
+
+[sub_resource type="ProceduralSkyMaterial" id="Sky_mat"]
+sky_horizon_color = Color(0.42, 0.46, 0.5, 1)
+ground_horizon_color = Color(0.32, 0.34, 0.4, 1)
+ground_bottom_color = Color(0.13, 0.15, 0.2, 1)
+sky_top_color = Color(0.36, 0.42, 0.55, 1)
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("Sky_mat")
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 3
+ambient_light_color = Color(0.6, 0.65, 0.75, 1)
+ambient_light_energy = 0.45
+tonemap_mode = 2
+glow_enabled = true
+glow_intensity = 0.8
+glow_strength = 1.1
+glow_bloom = 0.1
+fog_enabled = true
+fog_light_color = Color(0.32, 0.36, 0.42, 1)
+fog_density = 0.005
+
+[sub_resource type="BoxShape3D" id="GroundShape"]
+size = Vector3(40, 0.4, 40)
+
+[sub_resource type="BoxMesh" id="GroundMesh"]
+size = Vector3(40, 0.4, 40)
+
+[sub_resource type="StandardMaterial3D" id="GroundMat"]
+albedo_color = Color(0.22, 0.25, 0.28, 1)
+roughness = 0.95
+
+[sub_resource type="CylinderMesh" id="PedestalMesh"]
+top_radius = 1.5
+bottom_radius = 1.7
+height = 0.4
+
+[sub_resource type="StandardMaterial3D" id="PedestalMat"]
+albedo_color = Color(0.4, 0.55, 0.85, 1)
+emission_enabled = true
+emission = Color(0.2, 0.4, 0.7, 1)
+emission_energy_multiplier = 0.6
+
+[sub_resource type="PackedScene" uid="uid://btemplate_zombie_packed" path="res://scenes/Zombie.tscn" id="z_packed"]
+
+[node name="Main" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.7071068, -0.5, 0.5, 0, 0.7071068, 0.7071068, -0.7071068, -0.5, 0.5, 0, 12, 0)
+shadow_enabled = true
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.1
+
+[node name="Ground" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+collision_layer = 1
+
+[node name="GroundCol" type="CollisionShape3D" parent="Ground"]
+shape = SubResource("GroundShape")
+
+[node name="GroundMesh" type="MeshInstance3D" parent="Ground"]
+mesh = SubResource("GroundMesh")
+material_override = SubResource("GroundMat")
+
+[node name="Pedestal" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = SubResource("PedestalMesh")
+material_override = SubResource("PedestalMat")
+
+[node name="PedestalLight" type="OmniLight3D" parent="Pedestal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+light_color = Color(0.5, 0.7, 1, 1)
+light_energy = 1.5
+omni_range = 6.0
+
+[node name="Spawner_NW" type="Node3D" parent="." groups=["spawners"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -8)
+script = ExtResource("5_spawner")
+zombie_scene = ExtResource("2_zombie")
+fbx_path = "res://assets/zombies/Zombiegirl W Kurniawan.fbx"
+hp = 60
+
+[node name="Spawner_NE" type="Node3D" parent="." groups=["spawners"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -8)
+script = ExtResource("5_spawner")
+zombie_scene = ExtResource("2_zombie")
+fbx_path = "res://assets/zombies/Yaku J Ignite.fbx"
+hp = 60
+
+[node name="Spawner_SE" type="Node3D" parent="." groups=["spawners"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 8)
+script = ExtResource("5_spawner")
+zombie_scene = ExtResource("2_zombie")
+fbx_path = "res://assets/zombies/Survivor A Lusth.fbx"
+hp = 60
+
+[node name="Spawner_SW" type="Node3D" parent="." groups=["spawners"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 8)
+script = ExtResource("5_spawner")
+zombie_scene = ExtResource("2_zombie")
+fbx_path = "res://assets/zombies/Pumpkinhulk L Shaw.fbx"
+hp = 90
+
+[node name="Player" parent="." instance=ExtResource("1_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 4)
+
+[node name="HUD" parent="." instance=ExtResource("3_hud")]
+
+[node name="VFXParamPanel" parent="." instance=ExtResource("4_panel")]

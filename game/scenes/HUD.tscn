@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3 uid="uid://btemplate_hud"]
+
+[ext_resource type="Script" path="res://scripts/hud.gd" id="1_hud"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="Margin" type="MarginContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="V" type="VBoxContainer" parent="Margin"]
+size_flags_vertical = 0
+
+[node name="HP" type="ProgressBar" parent="Margin/V"]
+custom_minimum_size = Vector2(220, 18)
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="Preset" type="Label" parent="Margin/V"]
+text = "PRESET: fire"
+
+[node name="FrameTime" type="Label" parent="Margin/V"]
+text = "0.0 ms / 0 FPS"
+
+[node name="Hint" type="Label" parent="Margin/V"]
+text = "1-6 cast    F1 panel    LMB attack"

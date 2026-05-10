@@ -1,0 +1,286 @@
+# material -> picked image  (alternatives in [])
+# How to fix a wrong pick:
+#   1. copy _overrides_template.json -> overrides.json
+#   2. change the value of the wrong material to the right image name
+#   3. re-run:  export_mixamo.bat <input.blend> <out_dir> overrides.json
+
+MToon Outline (N00_000_00_Body_00_SKIN (Instance))
+    picked   : _10
+    options  : Shader_NoneBlack, MatcapWarp, _11
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_10 -> via socket:Base Color
+
+MToon Outline (N00_000_00_Face_00_SKIN (Instance))
+    picked   : _04
+    options  : Shader_NoneBlack, MatcapWarp, _05, N00_000_00_Face_00_out
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_04 -> via socket:Base Color
+
+MToon Outline (N00_002_04_Tops_01_CLOTH (Instance))
+    picked   : _17
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_17 -> via socket:Base Color
+
+MToon Outline (N00_005_01_Tops_01_CLOTH (Instance))
+    picked   : _12
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_12 -> via socket:Base Color
+
+MToon Outline (N00_007_01_Accessory_Tie_01_CLOTH_01 (Instance))
+    picked   : _22
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_22 -> via socket:Base Color
+
+MToon Outline (N00_007_01_Accessory_Tie_01_CLOTH_02 (Instance))
+    picked   : _23
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_23 -> via socket:Base Color
+
+MToon Outline (N00_007_03_Tops_01_CLOTH_01 (Instance))
+    picked   : _13
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_13 -> via socket:Base Color
+
+MToon Outline (N00_007_03_Tops_01_CLOTH_02 (Instance))
+    picked   : _15
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_15 -> via socket:Base Color
+
+MToon Outline (N00_007_03_Tops_01_CLOTH_03 (Instance))
+    picked   : _16
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_16 -> via socket:Base Color
+
+MToon Outline (N00_007_03_Tops_01_CLOTH_04 (Instance))
+    picked   : _20
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_20 -> via socket:Base Color
+
+MToon Outline (N00_008_01_Shoes_01_CLOTH (Instance))
+    picked   : _19
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_19 -> via socket:Base Color
+
+MToon Outline (N00_010_01_Onepiece_00_CLOTH_01 (Instance))
+    picked   : _18
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_18 -> via socket:Base Color
+
+MToon Outline (N00_010_01_Onepiece_00_CLOTH_02 (Instance))
+    picked   : _21
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_21 -> via socket:Base Color
+
+N00_000_00_Body_00_SKIN (Instance)
+    picked   : _10
+    options  : Shader_NoneBlack, MatcapWarp, _11
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_10 -> via socket:Base Color
+
+N00_000_00_Body_00_SKIN (Instance).001
+    picked   : _10
+    options  : Shader_NoneBlack, _11
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_10 -> via socket:Base Color
+
+N00_000_00_EyeHighlight_00_EYE (Instance)
+    picked   : _03
+    options  : Shader_NoneBlack, Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_03 -> via socket:Base Color
+
+N00_000_00_EyeHighlight_00_EYE (Instance).001
+    picked   : _03
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_03 -> via socket:Base Color
+
+N00_000_00_EyeIris_00_EYE (Instance)
+    picked   : _02
+    options  : Shader_NoneBlack, Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_02 -> via socket:Base Color
+
+N00_000_00_EyeIris_00_EYE (Instance).001
+    picked   : _02
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_02 -> via socket:Base Color
+
+N00_000_00_EyeWhite_00_EYE (Instance)
+    picked   : _06
+    options  : Shader_NoneBlack, Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_06 -> via socket:Base Color
+
+N00_000_00_EyeWhite_00_EYE (Instance).001
+    picked   : _06
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_06 -> via socket:Base Color
+
+N00_000_00_Face_00_SKIN (Instance)
+    picked   : _04
+    options  : Shader_NoneBlack, MatcapWarp, _05, N00_000_00_Face_00_out
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_04 -> via socket:Base Color
+
+N00_000_00_Face_00_SKIN (Instance).001
+    picked   : _04
+    options  : Shader_NoneBlack, _05
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_04 -> via socket:Base Color
+
+N00_000_00_FaceBrow_00_FACE (Instance)
+    picked   : _07
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_07 -> via socket:Base Color
+
+N00_000_00_FaceBrow_00_FACE (Instance).001
+    picked   : _07
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_07 -> via socket:Base Color
+
+N00_000_00_FaceEyelash_00_FACE (Instance)
+    picked   : _08
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_08 -> via socket:Base Color
+
+N00_000_00_FaceEyelash_00_FACE (Instance).001
+    picked   : _08
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_08 -> via socket:Base Color
+
+N00_000_00_FaceEyeline_00_FACE (Instance)
+    picked   : _09
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_09 -> via socket:Base Color
+
+N00_000_00_FaceEyeline_00_FACE (Instance).001
+    picked   : _09
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_09 -> via socket:Base Color
+
+N00_000_00_FaceMouth_00_FACE (Instance)
+    picked   : _01
+    options  : Shader_NoneBlack, Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_01 -> via socket:Base Color
+
+N00_000_00_FaceMouth_00_FACE (Instance).001
+    picked   : _01
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_01 -> via socket:Base Color
+
+N00_000_00_HairBack_00_HAIR (Instance)
+    picked   : _14
+    options  : Shader_NoneBlack, N00_000_00_HairBack_00_nml
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_14 -> via socket:Base Color
+
+N00_000_00_HairBack_00_HAIR (Instance).001
+    picked   : _14
+    options  : Shader_NoneBlack, N00_000_00_HairBack_00_nml
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_14 -> via socket:Base Color
+
+N00_000_Hair_00_HAIR (Instance).001
+    picked   : _24
+    options  : _25, N00_000_Hair_00_nml
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_24 -> via socket:Base Color
+
+N00_002_04_Tops_01_CLOTH (Instance)
+    picked   : _17
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_17 -> via socket:Base Color
+
+N00_002_04_Tops_01_CLOTH (Instance).001
+    picked   : _17
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_17 -> via socket:Base Color
+
+N00_005_01_Tops_01_CLOTH (Instance)
+    picked   : _12
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_12 -> via socket:Base Color
+
+N00_005_01_Tops_01_CLOTH (Instance).001
+    picked   : _12
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_12 -> via socket:Base Color
+
+N00_007_01_Accessory_Tie_01_CLOTH_01 (Instance)
+    picked   : _22
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_22 -> via socket:Base Color
+
+N00_007_01_Accessory_Tie_01_CLOTH_01 (Instance).001
+    picked   : _22
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_22 -> via socket:Base Color
+
+N00_007_01_Accessory_Tie_01_CLOTH_02 (Instance)
+    picked   : _23
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_23 -> via socket:Base Color
+
+N00_007_01_Accessory_Tie_01_CLOTH_02 (Instance).001
+    picked   : _23
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_23 -> via socket:Base Color
+
+N00_007_03_Tops_01_CLOTH_01 (Instance)
+    picked   : _13
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_13 -> via socket:Base Color
+
+N00_007_03_Tops_01_CLOTH_01 (Instance).001
+    picked   : _13
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_13 -> via socket:Base Color
+
+N00_007_03_Tops_01_CLOTH_02 (Instance)
+    picked   : _15
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_15 -> via socket:Base Color
+
+N00_007_03_Tops_01_CLOTH_02 (Instance).001
+    picked   : _15
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_15 -> via socket:Base Color
+
+N00_007_03_Tops_01_CLOTH_03 (Instance)
+    picked   : _16
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_16 -> via socket:Base Color
+
+N00_007_03_Tops_01_CLOTH_03 (Instance).001
+    picked   : _16
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_16 -> via socket:Base Color
+
+N00_007_03_Tops_01_CLOTH_04 (Instance)
+    picked   : _20
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_20 -> via socket:Base Color
+
+N00_007_03_Tops_01_CLOTH_04 (Instance).001
+    picked   : _20
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_20 -> via socket:Base Color
+
+N00_008_01_Shoes_01_CLOTH (Instance)
+    picked   : _19
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_19 -> via socket:Base Color
+
+N00_008_01_Shoes_01_CLOTH (Instance).001
+    picked   : _19
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_19 -> via socket:Base Color
+
+N00_010_01_Onepiece_00_CLOTH_01 (Instance)
+    picked   : _18
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_18 -> via socket:Base Color
+
+N00_010_01_Onepiece_00_CLOTH_01 (Instance).001
+    picked   : _18
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_18 -> via socket:Base Color
+
+N00_010_01_Onepiece_00_CLOTH_02 (Instance)
+    picked   : _21
+    options  : Shader_NoneBlack, MatcapWarp, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Mtoon1Material.CompatibleShader -> TEX_IMAGE:_21 -> via socket:Base Color
+
+N00_010_01_Onepiece_00_CLOTH_02 (Instance).001
+    picked   : _21
+    options  : Shader_NoneBlack, Shader_NoneNormal
+    via      : BSDF_PRINCIPLED:Principled BSDF -> TEX_IMAGE:_21 -> via socket:Base Color
+

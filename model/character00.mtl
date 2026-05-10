@@ -1,0 +1,244 @@
+# Blender 5.1.1 MTL File: 'character.blend'
+# www.blender.org
+
+newmtl N00_000_00_Body_00_SKIN_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_10.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_10.png
+map_Bump -bm 1.000000 C:/_11.png
+
+newmtl N00_000_00_EyeHighlight_00_EYE_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_03.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_03.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_000_00_EyeIris_00_EYE_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_02.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_02.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_000_00_EyeWhite_00_EYE_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_06.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_06.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_000_00_FaceBrow_00_FACE_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_07.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_07.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_000_00_FaceEyelash_00_FACE_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_08.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_08.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_000_00_FaceEyeline_00_FACE_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_09.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_09.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_000_00_FaceMouth_00_FACE_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_01.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_01.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_000_00_Face_00_SKIN_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_04.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_04.png
+map_Bump -bm 1.000000 C:/_05.png
+
+newmtl N00_000_00_HairBack_00_HAIR_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_14.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_14.png
+map_Bump -bm 1.000000 C:/N00_000_00_HairBack_00_nml.png
+
+newmtl N00_000_Hair_00_HAIR_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_24.png
+map_Ke C:/_25.png
+map_d C:/_24.png
+map_Bump -bm 0.300000 C:/N00_000_Hair_00_nml.png
+
+newmtl N00_002_04_Tops_01_CLOTH_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_17.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_17.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_005_01_Tops_01_CLOTH_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_12.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_12.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_007_01_Accessory_Tie_01_CLOTH_01_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_22.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_22.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_007_01_Accessory_Tie_01_CLOTH_02_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_23.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_23.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_007_03_Tops_01_CLOTH_01_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_13.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_13.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_007_03_Tops_01_CLOTH_02_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_15.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_15.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_007_03_Tops_01_CLOTH_03_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_16.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_16.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_007_03_Tops_01_CLOTH_04_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_20.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_20.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_008_01_Shoes_01_CLOTH_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_19.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_19.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_010_01_Onepiece_00_CLOTH_01_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_18.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_18.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png
+
+newmtl N00_010_01_Onepiece_00_CLOTH_02_(Instance).001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 3
+map_Kd C:/_21.png
+map_Ke C:/Shader_NoneBlack.png
+map_d C:/_21.png
+map_Bump -bm 1.000000 C:/Shader_NoneNormal.png

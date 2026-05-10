@@ -1,0 +1,39 @@
+# Godot 4 — engine-managed caches & imports
+game/.godot/
+game/*.translation
+
+# Generated import sidecars are needed by Godot to load the assets, so we
+# keep them in the repo (.import files). The actual cached binaries under
+# .godot/imported/ are regenerated locally on first editor open — skip those.
+
+# Web export output — large (104 MB pck + 34 MB wasm), regenerable
+web_build/index.pck
+web_build/index.wasm
+web_build/index.js
+web_build/index.html
+web_build/index.audio.worklet.js
+web_build/index*.png
+
+# User-saved presets (per-user state, not source)
+user_presets/
+
+# Tools: local server log
+tools/server-8090.log
+tools/server-8090.log.err
+tools/server.log
+
+# Editor scratch
+*.bak
+*.swp
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# Background-process output dirs (Claude Code task logs)
+.claude/
+
+# IDE state
+.vscode/
+.idea/
+*.code-workspace

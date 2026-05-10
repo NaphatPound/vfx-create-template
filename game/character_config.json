@@ -1,0 +1,39 @@
+{
+  "model_path": "res://assets/models/character_rigged.fbx",
+  "animations": {
+    "idle": "Idle",
+    "walk": "Walking",
+    "run": "Fast Run",
+    "jump": "Jumping",
+    "attack_1": "Standing Melee Attack Horizontal"
+  },
+  "animation_files": [
+    "res://assets/animations/Standing Melee Attack Horizontal.fbx",
+    "res://assets/animations/Jumping.fbx",
+    "res://assets/animations/Fast Run.fbx",
+    "res://assets/animations/Idle.fbx",
+    "res://assets/animations/Walking.fbx"
+  ],
+  "hitboxes": [
+    {
+      "animation_name": "Standing Melee Attack Horizontal",
+      "bone_attachment": "mixamorig_RightHandThumb4",
+      "hitbox_data": {
+        "start_frame": 23,
+        "end_frame": 30,
+        "start_time_sec": 0.7666666666666666,
+        "end_time_sec": 1.0,
+        "box_extents": {
+          "x": 0.4,
+          "y": 0.4,
+          "z": 0.4
+        },
+        "box_offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    }
+  ]
+}
